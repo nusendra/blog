@@ -7,6 +7,15 @@
 	<div class="container px-5 py-24 mx-auto mt-0 lg:mt-[-225px]">
 		<div class="flex flex-wrap -m-4">
 			<TalkCard
+				thumbnailUrl="/talks/nusendra-logicodix-talks.webp"
+				thumbnailAlt="nusendra talks about unlocking the future: scaling human creativity with ai innovation at logicodix 2026 seminar, fakultas teknik universitas negeri surabaya"
+				tag="Offline Seminar"
+				title="Unlocking the Future: Scaling Human Creativity with AI Innovation"
+				description="Ngobrol soal bagaimana AI bisa melipatgandakan kreativitas manusia, bukan menggantikannya"
+				slideUrl="https://docs.google.com/presentation/d/17BzwVY5REylgtwMbzPmlVGq5XVn-FvNa2EqFUPim4zI/edit?usp=sharing"
+			/>
+
+			<TalkCard
 				thumbnailUrl="/talks/nusendra-mxfest-talks.webp"
 				thumbnailAlt="nusendra talks about how ai is redesigning who does the work at road to mx fest 2026 surabaya"
 				tag="Offline Seminar"
