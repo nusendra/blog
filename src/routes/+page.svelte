@@ -5,7 +5,6 @@
 
 	import CourseList from "../components/CourseList.svelte";
 	import BlogList from "../components/BlogList.svelte";
-	import FeaturedTalk from "../components/FeaturedTalk.svelte";
 	import WorkHistoryItem from "../components/WorkHistoryItem.svelte";
 	import workHistories from "../lib/utils/work-history";
 	import playlist from "../lib/utils/video-playlist";
@@ -26,24 +25,6 @@
 	<div class="mx-auto w-full max-w-7xl lg:px-8">
 		<div class="relative px-4 sm:px-8 lg:px-12">
 			<div class="mx-auto max-w-2xl lg:max-w-5xl">
-				<!--
-					Featured talk is set explicitly: there is no talks data source in this repo
-					(/talks is hand-written TalkCard blocks; src/data/events.json drives the
-					right-rail card instead). To feature a different talk, edit these props.
-				-->
-				<div class="mb-20">
-					<FeaturedTalk
-						title="Unlocking the Future: Scaling Human Creativity with AI Innovation"
-						event="LOGICODIX 2026 Seminar — Gedung E1, Fakultas Teknik, Universitas Negeri Surabaya"
-						date="2026-11-29"
-						description="Ngobrol soal bagaimana AI bisa melipatgandakan kreativitas manusia, bukan menggantikannya"
-						image="/talks/nusendra-logicodix.webp"
-						imageAlt="logicodix 2026 seminar poster: speaker nusendra hanggarawan, senior engineer at sltech us and tech community enthusiast, 29 november 2026 at 12.00 in gedung e1 fakultas teknik universitas negeri surabaya, with a registration qr code and htm 15k discounted to 5k"
-						imageWidth={587}
-						imageHeight={781}
-						slidesUrl="https://docs.google.com/presentation/d/17BzwVY5REylgtwMbzPmlVGq5XVn-FvNa2EqFUPim4zI/edit?usp=sharing"
-					/>
-				</div>
 				<div
 					class="mx-auto grid max-w-xl grid-cols-1 gap-y-20 lg:max-w-none lg:grid-cols-2"
 				>
