@@ -7,6 +7,14 @@
 	<div class="container px-5 py-24 mx-auto mt-0 lg:mt-[-225px]">
 		<div class="flex flex-wrap -m-4">
 			<TalkCard
+				thumbnailUrl="/talks/nusendra-surabayadev-talks.webp"
+				thumbnailAlt="nusendra talks about formal verification for fresh graduates at surabayadev 12th anniversary parallel session, universitas 17 agustus 1945 surabaya"
+				tag="Offline Seminar"
+				title="Nobody Hires Vibe Coders. Fresh Grads, You're Cooked! Learn Formal Verification and Get Hired"
+				description="Belajar formal verification untuk menulis kode yang terbukti benar, biar fresh grad tetap dilirik di era vibe coding"
+			/>
+
+			<TalkCard
 				thumbnailUrl="/talks/nusendra-logicodix-talks.webp"
 				thumbnailAlt="nusendra talks about unlocking the future: scaling human creativity with ai innovation at logicodix 2026 seminar, fakultas teknik universitas negeri surabaya"
 				tag="Offline Seminar"

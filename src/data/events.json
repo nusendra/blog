@@ -1,5 +1,15 @@
 [
   {
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "image": "/talks/nusendra-surabayadev.webp",
+    "image_width": 1080,
+    "image_height": 1350,
+    "alt_image": "Poster SurabayaDev 12th Anniversary Parallel Session: Nusendra Hanggarawan berbicara Sabtu, 12 Desember 2026 pukul 13.00-15.00 WIB di Universitas 17 Agustus 1945 Surabaya, dengan QR code pendaftaran di surabayadev.org",
+    "title": "Nobody Hires Vibe Coders. Fresh Grads, You're Cooked! Learn Formal Verification and Get Hired",
+    "description": "Parallel session SurabayaDev 12th Anniversary: belajar formal verification untuk menulis kode yang terbukti benar, dan dilirik perusahaan. Sabtu, 12 Desember 2026, 13.00-15.00 WIB di Universitas 17 Agustus 1945 Surabaya. Daftar di surabayadev.org."
+  },
+  {
     "start_date": "2026-11-29",
     "end_date": "2026-11-29",
     "image": "/talks/nusendra-logicodix.webp",
