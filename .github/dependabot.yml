@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # 0 = no routine version-update PRs; security update PRs still open.
+    open-pull-requests-limit: 0
+    ignore:
+      # Kit 3 needs vite 8, vite-plugin-svelte 7, TS 6, Node 22.17+. Migrate manually.
+      - dependency-name: "@sveltejs/kit"
+        update-types: ["version-update:semver-major"]
