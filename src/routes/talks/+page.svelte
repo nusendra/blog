@@ -12,6 +12,7 @@
 				tag="Offline Seminar"
 				title="Nobody Hires Vibe Coders. Fresh Grads, You're Cooked! Learn Formal Verification and Get Hired"
 				description="Belajar formal verification untuk menulis kode yang terbukti benar, biar fresh grad tetap dilirik di era vibe coding"
+				slideUrl="https://docs.google.com/presentation/d/1MDZpKr4whYbbQMJ2OlddH6s2CtTFgYE9rh6BRGyMRU4/edit?usp=sharing"
 			/>
 
 			<TalkCard
