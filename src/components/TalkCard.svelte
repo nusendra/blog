@@ -5,8 +5,12 @@
 		tag,
 		title,
 		description,
-		slideUrl
+		slideUrl = "",
+		videoUrl = ""
 	} = $props();
+
+	const linkBase =
+		"inline-flex items-center min-h-[44px] mt-3 py-2 px-4 rounded text-md focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-200";
 </script>
 
 <div class="xl:w-1/4 md:w-1/2 p-4 flex">
@@ -25,19 +29,32 @@
 		<p class="leading-relaxed text-base flex-grow">
 			{description}
 		</p>
-		{#if slideUrl}
-			<div class="flex flex-row-reverse">
-				<a
-					href={slideUrl}
-					target="_blank"
-					rel="noopener noreferrer"
-					class="rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-200"
-				>
-					<button
-						class="mt-3 text-black bg-yellow-400 border-0 py-1 px-5 hover:bg-indigo-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:ring-offset-2 focus-visible:ring-offset-gray-200 rounded text-md"
-						>Slide</button
-					></a
-				>
+		{#if slideUrl || videoUrl}
+			<div class="flex flex-wrap justify-end gap-2">
+				{#if slideUrl}
+					<a
+						href={slideUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+						aria-label="View slides: {title}"
+						class="{linkBase} {videoUrl
+							? 'text-gray-900 border border-gray-900 hover:bg-gray-900 hover:text-white'
+							: 'text-black bg-yellow-400 hover:bg-indigo-600 hover:text-white'}"
+					>
+						View slides
+					</a>
+				{/if}
+				{#if videoUrl}
+					<a
+						href={videoUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+						aria-label="Watch recording: {title}"
+						class="{linkBase} text-black bg-yellow-400 hover:bg-indigo-600 hover:text-white"
+					>
+						Watch recording
+					</a>
+				{/if}
 			</div>
 		{/if}
 	</div>

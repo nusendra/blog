@@ -13,6 +13,7 @@
 				title="Nobody Hires Vibe Coders. Fresh Grads, You're Cooked! Learn Formal Verification and Get Hired"
 				description="Belajar formal verification untuk menulis kode yang terbukti benar, biar fresh grad tetap dilirik di era vibe coding"
 				slideUrl="https://docs.google.com/presentation/d/1MDZpKr4whYbbQMJ2OlddH6s2CtTFgYE9rh6BRGyMRU4/edit?usp=sharing"
+				videoUrl="https://www.youtube.com/watch?v=JpbzCaJAbEg"
 			/>
 
 			<TalkCard
@@ -22,6 +23,7 @@
 				title="Unlocking the Future: Scaling Human Creativity with AI Innovation"
 				description="Ngobrol soal bagaimana AI bisa melipatgandakan kreativitas manusia, bukan menggantikannya"
 				slideUrl="https://docs.google.com/presentation/d/17BzwVY5REylgtwMbzPmlVGq5XVn-FvNa2EqFUPim4zI/edit?usp=sharing"
+				videoUrl="https://www.youtube.com/watch?v=Br-_tdWBX90"
 			/>
 
 			<TalkCard
